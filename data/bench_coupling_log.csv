@@ -1,0 +1,1 @@
+trial_id,date_iso8601,condition,gap_mm,steel_backing_present,steel_plate_spacing_mm,repeat_index,load_resistance_ohm,motor_supply_voltage_v,measured_freq_hz,peak_voltage_v,rms_voltage_v,ambient_temp_c,notes
